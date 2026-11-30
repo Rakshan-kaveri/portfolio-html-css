@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f0f0f;
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+
+a {
+  color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* header */
+header {
+  position: sticky;
+  top: 0;
+  background: #0f0f0f;
+  border-bottom: 1px solid #262626;
+  padding: 12px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a3a3a3;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* sections */
+section {
+  padding: 48px 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 8px 0 12px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 16px 0 8px;
+}
+
+section p {
+  margin-bottom: 12px;
+  color: #c4c4c4;
+}
+
+/* hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #333;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 18px;
+  background: #ffffff;
+  color: #0f0f0f;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* projects */
+.project {
+  background: #171717;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.project h3 {
+  margin-top: 0;
+}
+
+.tags {
+  font-size: 14px;
+  color: #8a8a8a;
+}
+
+.project a {
+  margin-right: 14px;
+  font-size: 15px;
+}
+
+/* skills */
+.skill-list,
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-list li {
+  background: #1f1f1f;
+  border: 1px solid #2e2e2e;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* contact */
+.contact-list a {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid #404040;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  background: #ffffff;
+  color: #0f0f0f;
+}
+
+/* footer */
+footer {
+  text-align: center;
+  padding: 24px 16px;
+  border-top: 1px solid #262626;
+  color: #8a8a8a;
+  font-size: 14px;
+}
